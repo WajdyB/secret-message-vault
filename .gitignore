@@ -1,0 +1,56 @@
+# Secret Message Vault - Git Ignore
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Database files
+*.sql
+*.db
+
+# Log files
+*.log
+logs/
+
+# Cache files
+cache/
+tmp/
+temp/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Testing
+coverage/
+.phpunit.result.cache
+
+# Backup files
+*.bak
+*.backup
+
+# Security
+*.key
+*.pem
+*.crt
+
+# Temporary files
+*.tmp
+*.temp 
